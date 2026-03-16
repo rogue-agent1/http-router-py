@@ -1,2 +1,5 @@
 # http-router-py
-Zero-dependency Python implementation.
+
+URL router with path parameters
+
+Zero-dependency Python. Stdlib only.
